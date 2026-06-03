@@ -205,4 +205,7 @@ physical coordinates are identical to pixel coordinates.
 
 ## License
 
-See [LICENSE](LICENSE) file for details.
+- **Inference code** (`*.py` and related scripts): licensed under the [Apache License 2.0](LICENSE).
+- **Model weights** (`*.pth`): licensed under the [Creative Commons Attribution Non Commercial Share Alike 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+Please ensure you comply with both licenses when using this repository.
